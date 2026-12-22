@@ -74,3 +74,13 @@ Proof of learning in cybersecurity, AI and software development, from my own pro
 - [Blog](https://muhammadabuzarqureshi.github.io/blog/)
 - [LinkedIn](https://linkedin.com/in/muhammad-abu-zar-qureshi)
 - [Email](mailto:abuzarq66@gmail.com)
+
+
+## Publications
+
+- [CyberSim](https://doi.org/10.5281/zenodo.25515045) — DOI: 10.5281/zenodo.25515045
+- [IFF](https://doi.org/10.5281/zenodo.25515112) — DOI: 10.5281/zenodo.25515112
+- [NullPath](https://doi.org/10.5281/zenodo.25515339) — DOI: 10.5281/zenodo.25515339
+- [PQ-Serve](https://doi.org/10.5281/zenodo.25515166) — DOI: 10.5281/zenodo.25515166
+- [Rust WASM](https://doi.org/10.5281/zenodo.25515363) — DOI: 10.5281/zenodo.25515363
+- [ResearchGate](https://www.researchgate.net/profile/Muhammad-Abu-Zar-Qureshi-2)
