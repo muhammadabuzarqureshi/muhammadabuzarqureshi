@@ -70,7 +70,7 @@ Proof of learning in cybersecurity, AI and software development, from my own pro
 
 ## Connect
 
-- [Portfolio](https://muhammadabuzarqureshi.github.io)
+- [Muhammad Abu Zar Qureshi](https://muhammadabuzarqureshi.github.io/)
 - [Blog](https://muhammadabuzarqureshi.github.io/blog/)
 - [LinkedIn](https://linkedin.com/in/muhammad-abu-zar-qureshi)
 - [Email](mailto:abuzarq66@gmail.com)
